@@ -40,5 +40,3 @@ The script generates the per-seed and summary CSV files and the figure in `resul
 ## Limitations and next question
 
 The T-learner is deliberately simple and the synthetic outcome model is favorable to logistic regression. Real observational data may violate exchangeability, overlap or model assumptions; this pilot cannot establish treatment effects in medicine. I'd like to explore how sensitivity analysis and uncertainty quantification could help a clinical team interpret estimated benefit.
-
-Implementation was AI-assisted; the simulation, assumptions and evaluation are documented for review and reproducibility.
